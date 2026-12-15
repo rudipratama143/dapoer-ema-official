@@ -3,7 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dapoer Ema - Biar Rasa Yang Berbicara</title>
+    
+    <!-- SEO DASAR & IDENTITAS PENCARIAN GOOGLE -->
+    <title>Dapoer Ema — Biar Rasa Yang Berbicara | Pesan Risol Online Kisaran</title>
+    <meta name="description" content="Pesan aneka risol premium Dapoer Ema (Risol Ayam Suir, Risol Mayo Telur Sosis, Risol Frozen, dan Paket Bundling Hemat) di Kisaran secara online. Praktis, higienis, bayar via Transfer Bank, E-Wallet, atau Cash.">
+    <meta name="keywords" content="Dapoer Ema, risol kisaran, risol ayam suir, risol mayo, risol frozen, paket bundling risol, jajanan kisaran, pesan makanan online kisaran">
+    <meta name="author" content="Dapoer Ema">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://dapoeremaofficial.my.id/">
+
+    <!-- OPEN GRAPH (PRATINJAU SAAT LINK DIBAGIKAN DI WHATSAPP / MEDSOS) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Dapoer Ema">
+    <meta property="og:url" content="https://dapoeremaofficial.my.id/">
+    <meta property="og:title" content="Dapoer Ema — Biar Rasa Yang Berbicara">
+    <meta property="og:description" content="Nikmati sajian risol premium & paket bundling hemat dari Dapoer Ema. Pilih menu favoritmu, masuk keranjang, dan pesan langsung via WhatsApp!">
+    <meta property="og:image" content="https://lh3.googleusercontent.com/d/1vL4_yuvSn5ql5Y7kmJgWek7gv3wH7xfP">
+
+    <!-- SCHEMA.ORG LOKAL BISNIS -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FoodEstablishment",
+      "name": "Dapoer Ema",
+      "slogan": "Biar Rasa Yang Berbicara",
+      "url": "https://dapoeremaofficial.my.id/",
+      "telephone": "+6281269864044",
+      "servesCuisine": "Indonesian Snacks, Risol",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Gambas, Perumahan Wahyu Asri No. 24",
+        "addressLocality": "Kisaran Timur",
+        "addressRegion": "Sumatera Utara",
+        "postalCode": "21263",
+        "addressCountry": "ID"
+      }
+    }
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -16,7 +53,7 @@
                         emaRed: '#C81010',
                         emaRedDark: '#9E0B0B',
                         emaYellow: '#FFE64D',
-                        emaYellowLight: '#FFF8CC',
+                        emaYellowLight: '#FFF8CC'
                     }
                 }
             }
@@ -28,7 +65,6 @@
             from { opacity: 0; transform: translateY(20px) scale(0.97); } 
             to { opacity: 1; transform: translateY(0) scale(1); } 
         }
-        /* Sembunyikan scrollbar pada tab kategori */
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
@@ -44,18 +80,21 @@
     <!-- HEADER / NAVBAR -->
     <header class="bg-emaRed text-white shadow-md sticky top-0 z-30">
         <div class="max-w-5xl mx-auto px-4 py-3 flex justify-between items-center gap-3">
-            <!-- Logo & Nama Toko -->
             <div class="flex items-center gap-3">
                 <div class="w-11 h-11 rounded-full bg-emaYellow p-0.5 shadow-inner flex-shrink-0 overflow-hidden border-2 border-white">
-                    <img id="header-logo" src="" alt="Logo Dapoer Ema" class="w-full h-full object-cover rounded-full bg-white">
+                    <img id="header-logo" src="https://lh3.googleusercontent.com/d/1vL4_yuvSn5ql5Y7kmJgWek7gv3wH7xfP" alt="Logo Dapoer Ema" class="w-full h-full object-cover rounded-full bg-white">
                 </div>
                 <div>
-                    <h1 id="header-nama-toko" class="text-lg sm:text-xl font-extrabold tracking-tight text-emaYellow leading-tight">Dapoer Ema</h1>
+                    <div class="flex items-center gap-2">
+                        <h1 id="header-nama-toko" class="text-lg sm:text-xl font-extrabold tracking-tight text-emaYellow leading-tight">Dapoer Ema</h1>
+                        <span id="store-status-badge" class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-500 text-white shadow-xs">
+                            BUKA
+                        </span>
+                    </div>
                     <p id="header-tagline" class="text-[11px] sm:text-xs text-white/90 italic font-medium">Biar Rasa Yang Berbicara</p>
                 </div>
             </div>
             
-            <!-- Tombol Keranjang Atas -->
             <button onclick="bukaKeranjang()" class="relative bg-emaYellow hover:bg-yellow-300 text-emaRedDark font-bold px-3.5 py-2 rounded-full flex items-center gap-2 transition shadow active:scale-95">
                 <i class="fas fa-shopping-basket"></i>
                 <span class="text-xs sm:text-sm hidden sm:inline">Keranjang</span>
@@ -67,19 +106,28 @@
     <!-- HERO BANNER & PENCARIAN -->
     <section class="bg-gradient-to-b from-emaRed to-emaRedDark text-white pt-4 pb-8 px-4 rounded-b-3xl shadow-sm">
         <div class="max-w-5xl mx-auto">
-            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 mb-4 flex items-center justify-between">
+            <div id="store-closed-alert" class="hidden mb-3 bg-stone-900/90 border border-emaYellow/50 text-white rounded-xl px-4 py-2.5 text-xs flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-clock text-emaYellow"></i>
+                    <span id="store-hours-text">Jam Operasional: 08.00 - 21.00 WIB</span>
+                </div>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 mb-4 flex items-center justify-between gap-3">
                 <div>
-                    <span class="inline-block bg-emaYellow text-emaRedDark text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full mb-1">Pesan Online Praktis</span>
+                    <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+                        <span class="inline-block bg-emaYellow text-emaRedDark text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full">Pesan Online Praktis</span>
+                        <span id="promo-banner-pill" class="inline-block bg-white/20 text-white text-[10px] font-semibold px-2.5 py-0.5 rounded-full"><i class="fas fa-truck text-emaYellow mr-1"></i>Tersedia Promo Gratis Ongkir</span>
+                    </div>
                     <h2 class="text-base sm:text-lg font-bold leading-snug">Nikmati Sajian dengan Cita Rasa yang Premium</h2>
-                    <p class="text-xs text-white/80 mt-0.5">Pilih menu favoritmu, pesan dan langsung kami proses.</p>
+                    <p class="text-xs text-white/85 mt-0.5">Pilih satuan atau paket bundling hemat, pesan dan langsung kami proses.</p>
                 </div>
                 <i class="fas fa-utensils text-3xl sm:text-4xl text-emaYellow/80 hidden sm:block pr-2"></i>
             </div>
 
-            <!-- Kolom Pencarian -->
             <div class="relative">
                 <i class="fas fa-search absolute left-4 top-3.5 text-stone-400 text-sm"></i>
-                <input type="text" id="search-input" onkeyup="filterProduk()" placeholder="Silahkan cari menu risol spesial disini..." 
+                <input type="text" id="search-input" onkeyup="filterProduk()" placeholder="Cari menu risol satuan atau paket bundling hemat..." 
                     class="w-full pl-11 pr-4 py-3 bg-white text-stone-800 placeholder-stone-400 rounded-xl text-sm shadow-md focus:ring-2 focus:ring-emaYellow outline-none transition">
             </div>
         </div>
@@ -92,24 +140,18 @@
                 class="kat-btn active bg-emaYellow text-emaRedDark font-bold border border-emaYellow shadow-sm px-4 py-2 rounded-full text-xs whitespace-nowrap transition">
                 Semua Menu
             </button>
-            <!-- Kategori lain dari Google Sheets otomatis muncul di sini -->
         </div>
     </div>
 
     <!-- KONTEN UTAMA: KATALOG PRODUK -->
     <main class="max-w-5xl mx-auto px-4 pt-5">
-        <!-- Indikator Loading -->
         <div id="loading" class="text-center py-16">
             <i class="fas fa-circle-notch fa-spin text-3xl text-emaRed mb-3"></i>
             <p class="text-stone-500 text-sm font-medium">Menyiapkan daftar menu Dapoer Ema...</p>
         </div>
 
-        <!-- Grid Produk -->
-        <div id="product-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3.5 sm:gap-5 hidden">
-            <!-- Kartu produk dirender oleh JavaScript -->
-        </div>
+        <div id="product-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3.5 sm:gap-5 hidden"></div>
 
-        <!-- Pesan Jika Produk Kosong -->
         <div id="empty-state" class="text-center py-16 hidden">
             <div class="w-16 h-16 bg-emaYellowLight text-emaRed rounded-full flex items-center justify-center mx-auto mb-3 text-2xl">
                 <i class="fas fa-search"></i>
@@ -119,13 +161,73 @@
         </div>
     </main>
 
-    <!-- FLOATING CART BAR BAWAH (MUNCUL JIKA ADA ITEM DI KERANJANG) -->
+    <!-- BAGIAN ULASAN / TESTIMONI PELANGGAN -->
+    <section id="testimoni" class="max-w-5xl mx-auto px-4 mt-10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <div>
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-emaRed">Kata Pelanggan Kami</span>
+                <h2 class="text-lg sm:text-xl font-extrabold text-stone-800">Ulasan Pembeli Dapoer Ema</h2>
+            </div>
+            <button onclick="bukaModalUlasan()" class="self-start sm:self-auto bg-white hover:bg-emaYellowLight text-emaRedDark border border-emaYellow font-bold text-xs px-3.5 py-2 rounded-xl shadow-xs transition flex items-center gap-1.5">
+                <i class="fas fa-star text-amber-400"></i>
+                <span>Tulis Ulasan Anda</span>
+            </button>
+        </div>
+
+        <div id="testimonial-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-3.5"></div>
+    </section>
+
+    <!-- BAGIAN LOKASI TOKO OFFLINE (GOOGLE MAPS) -->
+    <section id="lokasi-toko" class="max-w-5xl mx-auto px-4 mt-10">
+        <div class="bg-white rounded-2xl shadow-xs border border-stone-200 overflow-hidden">
+            <div class="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-stone-100 bg-gradient-to-r from-white to-emaYellowLight/40">
+                <div class="flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-emaRed text-emaYellow flex items-center justify-center flex-shrink-0 mt-0.5 shadow-xs">
+                        <i class="fas fa-store text-base"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h2 class="text-base sm:text-lg font-extrabold text-stone-800">Toko Offline Dapoer Ema</h2>
+                            <span class="bg-emerald-100 text-emerald-700 text-[10px] font-bold px-2 py-0.5 rounded-full">Bisa Pickup</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-stone-600 font-medium mt-0.5">
+                            <i class="fas fa-map-marker-alt text-emaRed mr-1"></i> JL. Gambas, Per. Wahyu 24 (Siumbut Baru, Kec. Kota Kisaran Timur)
+                        </p>
+                    </div>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=2.9808546541672616,99.65514397348917" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-2 bg-emaRed hover:bg-emaRedDark text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-xs transition active:scale-95 whitespace-nowrap">
+                    <i class="fas fa-directions text-emaYellow text-sm"></i>
+                    <span>Buka Rute Google Maps</span>
+                </a>
+            </div>
+            
+            <div class="w-full h-64 sm:h-72 bg-stone-100 relative">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.4199645999574!2d99.65514397348917!3d2.9808546541672616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30324c221597c8a3%3A0x27f55e2664fc1da9!2sJl.%20Gambas%20perumahan%20wahyu%20asri%20No.24kel%2C%20Siumbut%20Baru%2C%20Kec.%20Kota%20Kisaran%20Timur%2C%20Kabupaten%20Asahan%2C%20Sumatera%20Utara%2021263!5e0!3m2!1sid!2sid!4v1797315576782!5m2!1sid!2sid" 
+                    class="w-full h-full border-0" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Peta Lokasi Toko Offline Dapoer Ema">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="max-w-5xl mx-auto px-4 mt-8 text-center text-xs text-stone-400">
+        <p class="font-semibold text-stone-500">Dapoer Ema — <span class="italic">Biar Rasa Yang Berbicara</span></p>
+        <p class="mt-1">JL. Gambas, Per. Wahyu 24, Kisaran Timur • WhatsApp: 0812-6986-4044</p>
+    </footer>
+
+    <!-- FLOATING CART BAR -->
     <div id="floating-cart" class="fixed bottom-4 left-4 right-4 max-w-lg mx-auto z-30 hidden">
         <button onclick="bukaKeranjang()" class="w-full bg-emaRed hover:bg-emaRedDark text-white p-3.5 rounded-2xl shadow-xl border-2 border-emaYellow flex items-center justify-between transition active:scale-98">
             <div class="flex items-center gap-3">
                 <div class="bg-emaYellow text-emaRedDark font-extrabold w-8 h-8 rounded-xl flex items-center justify-center text-sm" id="float-qty">0</div>
                 <div class="text-left">
-                    <p class="text-[11px] text-white/80 leading-none">Total Sementara</p>
+                    <p class="text-[11px] text-white/80 leading-none">Subtotal Produk</p>
                     <p class="text-sm sm:text-base font-extrabold text-emaYellow mt-0.5" id="float-total">Rp 0</p>
                 </div>
             </div>
@@ -140,7 +242,6 @@
     <div id="cart-modal" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden flex items-end sm:items-center justify-center sm:p-4">
         <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-lg w-full max-h-[92vh] flex flex-col modal-enter shadow-2xl overflow-hidden">
             
-            <!-- Header Modal -->
             <div class="px-6 py-4 bg-emaRed text-white flex justify-between items-center">
                 <div class="flex items-center gap-2">
                     <i class="fas fa-receipt text-emaYellow"></i>
@@ -149,81 +250,119 @@
                 <button onclick="tutupKeranjang()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-white transition">&times;</button>
             </div>
 
-            <!-- Isi Keranjang & Form -->
             <div class="p-5 sm:p-6 overflow-y-auto flex-1 space-y-5">
-                <!-- Daftar Item -->
                 <div id="cart-items" class="space-y-2.5"></div>
 
-                <!-- Total Harga -->
-                <div id="cart-summary" class="bg-emaYellowLight border border-emaYellow rounded-xl p-3.5 flex justify-between items-center">
-                    <span class="text-sm font-bold text-stone-700">Total Pembayaran</span>
-                    <span id="cart-total" class="text-lg font-extrabold text-emaRed">Rp 0</span>
-                </div>
-
-                <!-- Form Data Pembeli & Pembayaran -->
-                <form id="checkout-form" onsubmit="prosesPesanan(event)" class="space-y-3.5 border-t border-stone-200 pt-4">
-                    <h3 class="text-xs font-extrabold uppercase tracking-wider text-stone-500">1. Data Pemesan & Pengiriman</h3>
+                <form id="checkout-form" onsubmit="prosesPesanan(event)" class="space-y-4 border-t border-stone-200 pt-4">
                     
-                    <div>
-                        <label class="block text-xs font-semibold text-stone-700 mb-1">Nama Lengkap *</label>
-                        <input type="text" id="cust-name" required placeholder="Masukkan nama Anda" 
-                            class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm focus:bg-white focus:border-emaRed outline-none transition">
-                    </div>
-                    <div>
-                        <label class="block text-xs font-semibold text-stone-700 mb-1">Nomor WhatsApp *</label>
-                        <input type="tel" id="cust-wa" required placeholder="Contoh: 081234567890" 
-                            class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm focus:bg-white focus:border-emaRed outline-none transition">
-                    </div>
-                    <div>
-                        <label class="block text-xs font-semibold text-stone-700 mb-1">Alamat Lengkap / Catatan Pesanan *</label>
-                        <textarea id="cust-address" required rows="2" placeholder="Alamat pengiriman atau catatan khusus (misal: pedas/tidak pedas)..." 
-                            class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm focus:bg-white focus:border-emaRed outline-none transition"></textarea>
+                    <!-- 1. DATA PEMESAN -->
+                    <div class="space-y-3">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-stone-500">1. Data Pemesan</h3>
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">Nama Lengkap *</label>
+                            <input type="text" id="cust-name" required placeholder="Masukkan nama Anda" 
+                                class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm focus:bg-white focus:border-emaRed outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">Nomor WhatsApp *</label>
+                            <input type="tel" id="cust-wa" required placeholder="Contoh: 081234567890" 
+                                class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm focus:bg-white focus:border-emaRed outline-none transition">
+                        </div>
                     </div>
 
-                    <!-- PILIHAN METODE PEMBAYARAN -->
-                    <div class="pt-2">
-                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-stone-500 mb-2">2. Pilih Metode Pembayaran *</h3>
+                    <!-- 2. OPSI PENGIRIMAN & ONGKOS KIRIM -->
+                    <div class="space-y-2.5 border-t border-stone-100 pt-3">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-stone-500">2. Pengiriman & Ongkos Kirim *</h3>
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">Pilih Metode / Area Pengiriman *</label>
+                            <select id="shipping-area" onchange="ubahAreaPengiriman()" required
+                                class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm font-medium focus:bg-white focus:border-emaRed outline-none transition">
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">Detail Alamat / Patokan Rumah *</label>
+                            <textarea id="cust-address" required rows="2" placeholder="Tulis nama jalan, nomor rumah, atau patokan (jika Ambil di Toko, tulis jam rencana ambil)..." 
+                                class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm focus:bg-white focus:border-emaRed outline-none transition"></textarea>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">
+                                Catatan Pesanan <span class="text-stone-400 font-normal">(Opsional)</span>
+                            </label>
+                            <textarea id="cust-notes" rows="2" placeholder="Permintaan tambahan: misal extra saus pedas, goreng garing, atau pisah sambal..." 
+                                class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm focus:bg-white focus:border-emaRed outline-none transition"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- 3. PILIH PROMO / VOUCHER (DROPDOWN) -->
+                    <div class="space-y-2 border-t border-stone-100 pt-3">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-stone-500">3. Pilih Promo / Voucher <span class="text-stone-400 font-normal">(Opsional)</span></h3>
+                        <select id="promo-select" onchange="terapkanVoucher()"
+                            class="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-200 rounded-xl text-sm font-medium focus:bg-white focus:border-emaRed outline-none transition">
+                        </select>
+                        <p id="promo-feedback" class="text-[11px] hidden"></p>
+                    </div>
+
+                    <!-- RINGKASAN BIAYA -->
+                    <div id="cart-summary" class="bg-emaYellowLight border border-emaYellow rounded-xl p-3.5 space-y-1.5 text-xs">
+                        <div class="flex justify-between text-stone-600">
+                            <span>Subtotal Produk</span>
+                            <span id="summary-subtotal" class="font-semibold">Rp 0</span>
+                        </div>
+                        <div class="flex justify-between text-stone-600">
+                            <span>Ongkos Kirim</span>
+                            <span id="summary-ongkir" class="font-semibold">Rp 0</span>
+                        </div>
+                        <div id="summary-discount-row" class="hidden flex justify-between text-emerald-700 font-semibold">
+                            <span>Potongan Promo (<span id="summary-promo-code"></span>)</span>
+                            <span id="summary-discount">- Rp 0</span>
+                        </div>
+                        <div class="border-t border-emaYellow pt-2 flex justify-between items-center">
+                            <span class="text-sm font-bold text-stone-800">Total Pembayaran</span>
+                            <span id="cart-total" class="text-lg font-extrabold text-emaRed">Rp 0</span>
+                        </div>
+                    </div>
+
+                    <!-- 4. METODE PEMBAYARAN -->
+                    <div class="pt-1">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-stone-500 mb-2">4. Pilih Metode Pembayaran *</h3>
                         <div class="grid grid-cols-1 gap-2" id="payment-options">
                             
-                            <!-- Opsi 1: Transfer Bank -->
                             <label class="cursor-pointer">
-                                <input type="radio" name="metode_bayar" value="Transfer Bank" class="peer sr-only" onchange="tampilkanInfoBayar(this.value)" required>
+                                <input type="radio" name="metode_bayar" value="Transfer via Bank" class="peer sr-only" onchange="tampilkanInfoBayar(this.value)" required>
                                 <div class="p-3 rounded-xl border border-stone-200 peer-checked:border-emaRed peer-checked:bg-red-50/50 flex items-center justify-between transition">
                                     <div class="flex items-center gap-3">
                                         <div class="w-8 h-8 rounded-lg bg-red-100 text-emaRed flex items-center justify-center"><i class="fas fa-university"></i></div>
                                         <div>
-                                            <p class="text-sm font-bold text-stone-800">Transfer Bank</p>
-                                            <p class="text-[11px] text-stone-500">BSI / MUAMALAT</p>
+                                            <p class="text-sm font-bold text-stone-800">Transfer via Bank</p>
+                                            <p class="text-[11px] text-stone-500">Transfer antar rekening bank + tombol salin nomor</p>
                                         </div>
                                     </div>
                                     <div class="w-4 h-4 rounded-full border-2 border-stone-300 peer-checked:border-emaRed"></div>
                                 </div>
                             </label>
 
-                            <!-- Opsi 2: QRIS / E-Wallet -->
                             <label class="cursor-pointer">
-                                <input type="radio" name="metode_bayar" value="QRIS / E-Wallet (DANA/GoPay)" class="peer sr-only" onchange="tampilkanInfoBayar(this.value)">
+                                <input type="radio" name="metode_bayar" value="E-Wallet" class="peer sr-only" onchange="tampilkanInfoBayar(this.value)">
                                 <div class="p-3 rounded-xl border border-stone-200 peer-checked:border-emaRed peer-checked:bg-red-50/50 flex items-center justify-between transition">
                                     <div class="flex items-center gap-3">
-                                        <div class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center"><i class="fas fa-qrcode"></i></div>
+                                        <div class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center"><i class="fas fa-wallet"></i></div>
                                         <div>
-                                            <p class="text-sm font-bold text-stone-800">QRIS / E-Wallet</p>
-                                            <p class="text-[11px] text-stone-500">DANA, GoPay, OVO, ShopeePay</p>
+                                            <p class="text-sm font-bold text-stone-800">E-Wallet</p>
+                                            <p class="text-[11px] text-stone-500">DANA / GoPay / OVO / ShopeePay + tombol salin nomor</p>
                                         </div>
                                     </div>
                                     <div class="w-4 h-4 rounded-full border-2 border-stone-300 peer-checked:border-emaRed"></div>
                                 </div>
                             </label>
 
-                            <!-- Opsi 3: COD -->
                             <label class="cursor-pointer">
-                                <input type="radio" name="metode_bayar" value="COD (Bayar di Tempat)" class="peer sr-only" onchange="tampilkanInfoBayar(this.value)">
+                                <input type="radio" name="metode_bayar" value="Cash (Tunai)" class="peer sr-only" onchange="tampilkanInfoBayar(this.value)">
                                 <div class="p-3 rounded-xl border border-stone-200 peer-checked:border-emaRed peer-checked:bg-red-50/50 flex items-center justify-between transition">
                                     <div class="flex items-center gap-3">
-                                        <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center"><i class="fas fa-hand-holding-usd"></i></div>
+                                        <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center"><i class="fas fa-money-bill-wave"></i></div>
                                         <div>
-                                            <p class="text-sm font-bold text-stone-800">COD (Bayar di Tempat)</p>
-                                            <p class="text-[11px] text-stone-500">Bayar tunai saat pesanan tiba</p>
+                                            <p class="text-sm font-bold text-stone-800">Cash (Tunai)</p>
+                                            <p class="text-[11px] text-stone-500">Bayar tunai langsung di toko atau saat diterima</p>
                                         </div>
                                     </div>
                                     <div class="w-4 h-4 rounded-full border-2 border-stone-300 peer-checked:border-emaRed"></div>
@@ -231,8 +370,7 @@
                             </label>
                         </div>
 
-                        <!-- Kotak Info Rekening/Instruksi Dinamis -->
-                        <div id="payment-detail-box" class="hidden mt-2.5 p-3 rounded-xl bg-stone-100 border border-stone-200 text-xs text-stone-700"></div>
+                        <div id="payment-detail-box" class="hidden mt-2.5 p-3.5 rounded-xl bg-stone-100 border border-stone-200 text-xs text-stone-700"></div>
                     </div>
 
                     <button type="submit" id="btn-submit" class="w-full bg-emaRed hover:bg-emaRedDark text-white font-bold py-3.5 rounded-xl shadow-lg transition flex justify-center items-center gap-2 mt-3 active:scale-98">
@@ -244,30 +382,118 @@
         </div>
     </div>
 
+    <!-- MODAL KIRIM ULASAN PELANGGAN -->
+    <div id="review-modal" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full modal-enter shadow-2xl overflow-hidden">
+            <div class="px-5 py-4 bg-emaRed text-white flex justify-between items-center">
+                <h3 class="text-base font-bold flex items-center gap-2"><i class="fas fa-star text-emaYellow"></i> Tulis Ulasan Dapoer Ema</h3>
+                <button onclick="tutupModalUlasan()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-white">&times;</button>
+            </div>
+            <form onsubmit="kirimUlasanSheets(event)" class="p-5 space-y-3.5">
+                <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">Nama Anda *</label>
+                    <input type="text" id="rev-name" required placeholder="Contoh: Rina Sari" class="w-full px-3.5 py-2 bg-stone-50 border border-stone-200 rounded-xl text-sm outline-none focus:border-emaRed">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">Menu yang Dipesan *</label>
+                    <input type="text" id="rev-menu" required placeholder="Contoh: Risol Mayo & Risol Ayam Suir" class="w-full px-3.5 py-2 bg-stone-50 border border-stone-200 rounded-xl text-sm outline-none focus:border-emaRed">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">Penilaian Bintang *</label>
+                    <select id="rev-rating" class="w-full px-3.5 py-2 bg-stone-50 border border-stone-200 rounded-xl text-sm font-semibold outline-none focus:border-emaRed">
+                        <option value="5">⭐⭐⭐⭐⭐ (5/5 - Sangat Puas)</option>
+                        <option value="4">⭐⭐⭐⭐ (4/5 - Enak & Puas)</option>
+                        <option value="3">⭐⭐⭐ (3/5 - Cukup Baik)</option>
+                        <option value="2">⭐⭐ (2/5 - Kurang Cocok)</option>
+                        <option value="1">⭐ (1/5 - Kecewa)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">Kesan & Ulasan Anda *</label>
+                    <textarea id="rev-text" required rows="3" placeholder="Ceritakan rasa risol atau pelayanan kami..." class="w-full px-3.5 py-2 bg-stone-50 border border-stone-200 rounded-xl text-sm outline-none focus:border-emaRed"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-emaRed hover:bg-emaRedDark text-white font-bold py-3 rounded-xl text-xs shadow transition flex items-center justify-center gap-2">
+                    <i class="fas fa-paper-plane text-emaYellow text-sm"></i>
+                    <span>Kirim Ulasan Sekarang</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
     <!-- JAVASCRIPT LOGIKA APLIKASI -->
     <script>
-        // ==========================================
-        // 1. KONFIGURASI TOKO DAPOER EMA (WAJIB DIISI)
-        // ==========================================
         const CONFIG = {
             NAMA_TOKO: "Dapoer Ema",
             TAGLINE: "Biar Rasa Yang Berbicara",
-            // Ganti dengan link foto logo Anda (bisa link Google Drive atau ImgBB)
             LOGO_URL: "https://drive.google.com/file/d/1vL4_yuvSn5ql5Y7kmJgWek7gv3wH7xfP/view?usp=sharing", 
             SCRIPT_URL: "https://script.google.com/macros/s/AKfycby2ZH3qG1YYBBtzMwtFni9J3EZqzg9z7bZ-mQPgLBuMx4iPPfeJyTXY7oAV-B1Eoi7L/exec",
             WA_ADMIN: "6281269864044",
+
+            JADWAL_TOKO: {
+                modePaksa: "AUTO",
+                jamBuka: 8,
+                jamTutup: 21,
+                izinkanPesanSaatTutup: true
+            },
+
+            ONGKIR_AREA: [
+                { id: "pickup", nama: "Ambil Sendiri di Toko (JL. Gambas, Per. Wahyu 24)", tarif: 0 },
+                { id: "siumbut", nama: "Area Siumbut Baru / Kisaran Timur", tarif: 3000 },
+                { id: "kisaran_kota", nama: "Area Kisaran Kota / Kisaran Barat", tarif: 5000 },
+                { id: "luar_kisaran", nama: "Area Sekitaran Luar Kota Kisaran", tarif: 10000 }
+            ],
+
+            KODE_PROMO: {
+                "GRATIS ONGKIR": { 
+                    tipe: "ongkir", 
+                    minBelanja: 0, 
+                    keterangan: "Gratis ongkos kirim 100%" 
+                }
+            },
+
+            TESTIMONI_CADANGAN: [
+                {
+                    nama: "Indah",
+                    menu: "Risol Mayo Telur Sosis",
+                    rating: 5,
+                    ulasan: "Kulit risolnya lembut banget dan isian mayonya lumer melimpah, nggak bikin enek. Anak-anak di rumah suka banget!"
+                },
+                {
+                    nama: "Indah Nur",
+                    menu: "Risol Ayam Suir",
+                    rating: 5,
+                    ulasan: "Sedap Maa Syaa Allah kulit nya lembut!!, ayam nya pedes jugaa recomended kak, adek ana sampai nagih."
+                },
+                {
+                    nama: "Siti Rahma",
+                    menu: "Risol Frozen",
+                    rating: 5,
+                    ulasan: "Stok wajib di kulkas! Tinggal goreng sebentar langsung garing di luar, lembut di dalam. Packaging rapi dan bersih."
+                }
+            ],
             
-            // Info Rekening / Pembayaran yang muncul saat pelanggan memilih metode bayar
-            INFO_REKENING: {
-                "Transfer Bank": "Silakan transfer ke <b>BANK MUAMALAT: 2520016837</b> a.n. <b>Ema Pratiwi</b>. Bukti transfer dapat dikirimkan melalui WhatsApp setelah klik tombol pesan.",
-                "QRIS / E-Wallet (DANA/GoPay)": "Pembayaran via <b>DANA / GoPay: 081269864044</b> a.n. <b>Ema Pratiwi</b>, atau minta gambar kode QRIS melalui chat WhatsApp.",
-                "COD (Bayar di Tempat)": "Siapkan uang pas saat pesanan Anda sudah sampai dilokasi. Berlaku untuk area pengantaran Kisaran dan sekitarnya."
+            DATA_PEMBAYARAN: {
+                BANK: {
+                    namaBank: "BANK MUAMALAT",
+                    nomor: "2520016837",
+                    atasNama: "Ema Pratiwi"
+                },
+                EWALLET: {
+                    namaEwallet: "DANA",
+                    nomor: "081269864044",
+                    atasNama: "Ema Pratiwi"
+                }
             }
         };
 
-        // Fungsi Helper Konversi Link Google Drive Otomatis
+        let semuaProduk = [];
+        let keranjang = [];
+        let kategoriAktif = "Semua";
+        let promoAktif = null;
+        let statusTokoSaatIni = "BUKA";
+
         function formatDriveImage(url, fallback) {
-            if (!url || url.includes("TEMPEL_LINK")) return fallback;
+            if (!url || typeof url !== 'string' || url.includes("TEMPEL_LINK")) return fallback;
             if (url.includes('drive.google.com/file/d/')) {
                 const fileId = url.split('/d/')[1].split('/')[0];
                 return `https://lh3.googleusercontent.com/d/${fileId}`;
@@ -275,20 +501,163 @@
             return url;
         }
 
-        // Terapkan Konfigurasi Header
-        document.getElementById('header-nama-toko').innerText = CONFIG.NAMA_TOKO;
-        document.getElementById('header-tagline').innerText = CONFIG.TAGLINE;
-        document.getElementById('header-logo').src = formatDriveImage(CONFIG.LOGO_URL, 'https://via.placeholder.com/100/FFE64D/C81010?text=DE');
+        function formatRupiah(angka) {
+            const num = Number(angka) || 0;
+            return new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', minimumFractionDigits: 0 }).format(num);
+        }
 
-        let semuaProduk = [];
-        let keranjang = [];
-        let kategoriAktif = "Semua";
+        function cekStatusJadwalToko() {
+            const badge = document.getElementById('store-status-badge');
+            const alertBox = document.getElementById('store-closed-alert');
+            const hoursText = document.getElementById('store-hours-text');
+            if (!badge) return;
 
-        const formatRupiah = (angka) => {
-            return new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', minimumFractionDigits: 0 }).format(angka);
-        };
+            const jadwal = CONFIG.JADWAL_TOKO;
+            const jamSekarang = new Date().getHours();
 
-        // Notifikasi Toast Singkat
+            if (jadwal.modePaksa === "OPEN_PO") {
+                statusTokoSaatIni = "OPEN PO";
+                badge.innerText = "OPEN PO";
+                badge.className = "text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-400 text-stone-900 shadow-xs";
+                alertBox.classList.remove('hidden');
+                hoursText.innerText = "Saat ini membuka sistem Pre-Order (PO). Pesanan akan diproses sesuai jadwal pengantaran.";
+                return;
+            }
+
+            const sedangBuka = jadwal.modePaksa === "AUTO" && (jamSekarang >= jadwal.jamBuka && jamSekarang < jadwal.jamTutup);
+
+            if (sedangBuka) {
+                statusTokoSaatIni = "BUKA";
+                badge.innerText = "BUKA";
+                badge.className = "text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-500 text-white shadow-xs";
+            } else {
+                statusTokoSaatIni = "TUTUP";
+                badge.innerText = "TUTUP";
+                badge.className = "text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-stone-800 text-emaYellow border border-emaYellow/50";
+                alertBox.classList.remove('hidden');
+                const jamBukaStr = String(jadwal.jamBuka).padStart(2, '0') + ".00";
+                const jamTutupStr = String(jadwal.jamTutup).padStart(2, '0') + ".00";
+                hoursText.innerText = jadwal.izinkanPesanSaatTutup
+                    ? `Toko tutup (Jam buka ${jamBukaStr} - ${jamTutupStr} WIB). Anda tetap bisa kirim pesanan untuk jadwal besok.`
+                    : `Maaf, toko sedang tutup (Jam buka ${jamBukaStr} - ${jamTutupStr} WIB).`;
+            }
+        }
+
+        function initOpsiOngkir() {
+            const select = document.getElementById('shipping-area');
+            if (!select) return;
+            select.innerHTML = '';
+            CONFIG.ONGKIR_AREA.forEach(area => {
+                const opt = document.createElement('option');
+                opt.value = area.id;
+                const labelTarif = area.tarif === 0 ? "GRATIS" : formatRupiah(area.tarif);
+                opt.innerText = `${area.nama} (${labelTarif})`;
+                select.appendChild(opt);
+            });
+        }
+
+        function initOpsiPromo() {
+            const select = document.getElementById('promo-select');
+            if (!select) return;
+            select.innerHTML = '<option value="">-- Tidak menggunakan promo --</option>';
+
+            Object.entries(CONFIG.KODE_PROMO).forEach(([kode, detail]) => {
+                const opt = document.createElement('option');
+                opt.value = kode;
+                const syarat = detail.minBelanja > 0 ? ` (Min. ${formatRupiah(detail.minBelanja)})` : '';
+                opt.innerText = `${kode} — ${detail.keterangan}${syarat}`;
+                select.appendChild(opt);
+            });
+        }
+
+        function ubahAreaPengiriman() {
+            const promoEl = document.getElementById('promo-select');
+            if (promoEl && promoEl.value) {
+                terapkanVoucher();
+            } else {
+                hitungRingkasanTotal();
+            }
+        }
+
+        function renderKartuUlasan(daftarUlasan) {
+            const grid = document.getElementById('testimonial-grid');
+            if (!grid) return;
+            grid.innerHTML = '';
+            daftarUlasan.slice(0, 6).forEach(item => {
+                const jumlahBintang = Math.min(5, Math.max(1, Number(item.rating || 5)));
+                const stars = '<i class="fas fa-star text-amber-400 text-xs"></i>'.repeat(jumlahBintang);
+                grid.innerHTML += `
+                    <div class="bg-white p-4 rounded-2xl border border-stone-100 shadow-xs flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="flex gap-0.5">${stars}</div>
+                                <span class="text-[10px] font-semibold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full"><i class="fas fa-check-circle mr-0.5"></i> Pembeli</span>
+                            </div>
+                            <p class="text-xs text-stone-600 leading-relaxed italic">"${item.ulasan}"</p>
+                        </div>
+                        <div class="mt-3 pt-2.5 border-t border-stone-100 flex items-center justify-between">
+                            <p class="text-xs font-bold text-stone-800">${item.nama}</p>
+                            <p class="text-[10px] text-emaRed font-semibold">${item.menu}</p>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        async function muatUlasan() {
+            renderKartuUlasan(CONFIG.TESTIMONI_CADANGAN);
+            try {
+                const res = await fetch(`${CONFIG.SCRIPT_URL}?action=getUlasan`);
+                const ulasanSheets = await res.json();
+                if (Array.isArray(ulasanSheets) && ulasanSheets.length > 0) {
+                    renderKartuUlasan(ulasanSheets);
+                }
+            } catch (err) {
+                console.warn("Menggunakan ulasan bawaan:", err);
+            }
+        }
+
+        function bukaModalUlasan() {
+            document.getElementById('review-modal').classList.remove('hidden');
+        }
+
+        function tutupModalUlasan() {
+            document.getElementById('review-modal').classList.add('hidden');
+        }
+
+        async function kirimUlasanSheets(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            const teksAsli = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Mengirim ulasan...';
+
+            const payload = {
+                jenis: "ulasan",
+                nama: document.getElementById('rev-name').value.trim(),
+                menu: document.getElementById('rev-menu').value.trim(),
+                rating: Number(document.getElementById('rev-rating').value) || 5,
+                ulasan: document.getElementById('rev-text').value.trim()
+            };
+
+            try {
+                await fetch(CONFIG.SCRIPT_URL, {
+                    method: 'POST',
+                    body: JSON.stringify(payload)
+                });
+                tutupModalUlasan();
+                e.target.reset();
+                tampilkanToast("Terima kasih! Ulasan Anda sudah tampil di web.");
+                muatUlasan();
+            } catch (error) {
+                console.error("Gagal mengirim ulasan:", error);
+                alert("Terjadi gangguan koneksi saat mengirim ulasan. Silakan coba lagi.");
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = teksAsli;
+            }
+        }
+
         function tampilkanToast(pesan) {
             const toast = document.getElementById('toast');
             document.getElementById('toast-msg').innerText = pesan;
@@ -297,54 +666,120 @@
             setTimeout(() => {
                 toast.classList.remove('opacity-100', 'translate-y-0');
                 toast.classList.add('opacity-0', '-translate-y-2');
-            }, 1800);
+            }, 2200);
         }
 
-        // Tampilkan detail rekening saat metode pembayaran diklik
+        function salinNomorPembayaran(teksNomor, idTombol) {
+            navigator.clipboard.writeText(teksNomor).then(() => {
+                const btn = document.getElementById(idTombol);
+                const kontenAsli = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-check"></i> <span>Tersalin!</span>';
+                btn.classList.remove('bg-emaRed', 'hover:bg-emaRedDark');
+                btn.classList.add('bg-emerald-600');
+                tampilkanToast(`Nomor ${teksNomor} berhasil disalin!`);
+
+                setTimeout(() => {
+                    btn.innerHTML = kontenAsli;
+                    btn.classList.remove('bg-emerald-600');
+                    btn.classList.add('bg-emaRed', 'hover:bg-emaRedDark');
+                }, 2000);
+            }).catch(() => {
+                alert("Silakan salin manual: " + teksNomor);
+            });
+        }
+
         function tampilkanInfoBayar(metode) {
             const box = document.getElementById('payment-detail-box');
-            const info = CONFIG.INFO_REKENING[metode];
-            if (info) {
-                box.innerHTML = `<i class="fas fa-info-circle text-emaRed mr-1"></i> ${info}`;
-                box.classList.remove('hidden');
-            } else {
-                box.classList.add('hidden');
-            }
-        }
+            box.classList.remove('hidden');
 
-        // ==========================================
-        // 2. AMBIL DATA PRODUK DARI GOOGLE SHEETS
-        // ==========================================
-        async function muatProduk() {
-            try {
-                const response = await fetch(CONFIG.SCRIPT_URL);
-                const data = await response.json();
-                semuaProduk = data;
-                
-                buatTabKategori(data);
-                tampilkanProduk(data);
-                
-                document.getElementById('loading').classList.add('hidden');
-                document.getElementById('product-grid').classList.remove('hidden');
-            } catch (error) {
-                console.error("Gagal memuat produk:", error);
-                document.getElementById('loading').innerHTML = `
-                    <p class="text-emaRed font-semibold text-sm">Gagal memuat menu. Periksa koneksi atau URL Apps Script.</p>
+            if (metode === "Transfer via Bank") {
+                const bank = CONFIG.DATA_PEMBAYARAN.BANK;
+                box.innerHTML = `
+                    <p class="text-[11px] text-stone-500 font-semibold mb-1.5">Silakan transfer sesuai total bayar ke rekening:</p>
+                    <div class="flex items-center justify-between gap-2 bg-white p-2.5 rounded-lg border border-stone-200">
+                        <div>
+                            <span class="text-[10px] font-extrabold uppercase bg-red-100 text-emaRed px-2 py-0.5 rounded">${bank.namaBank}</span>
+                            <p class="font-extrabold text-stone-900 text-sm tracking-wide mt-1">${bank.nomor}</p>
+                            <p class="text-[11px] text-stone-500">a.n. <b>${bank.atasNama}</b></p>
+                        </div>
+                        <button type="button" id="btn-copy-bank" onclick="salinNomorPembayaran('${bank.nomor}', 'btn-copy-bank')"
+                            class="bg-emaRed hover:bg-emaRedDark text-white text-xs font-bold px-3 py-2 rounded-lg transition flex items-center gap-1.5 flex-shrink-0 shadow-xs active:scale-95">
+                            <i class="far fa-copy"></i> <span>Salin</span>
+                        </button>
+                    </div>
+                    <p class="text-[11px] text-stone-500 mt-1.5"><i class="fas fa-info-circle text-emaRed mr-1"></i>Kirimkan bukti transfer melalui WhatsApp setelah klik tombol pesan.</p>
+                `;
+            } else if (metode === "E-Wallet") {
+                const ew = CONFIG.DATA_PEMBAYARAN.EWALLET;
+                box.innerHTML = `
+                    <p class="text-[11px] text-stone-500 font-semibold mb-1.5">Silakan transfer via E-Wallet ke nomor berikut:</p>
+                    <div class="flex items-center justify-between gap-2 bg-white p-2.5 rounded-lg border border-stone-200">
+                        <div>
+                            <span class="text-[10px] font-extrabold uppercase bg-blue-100 text-blue-700 px-2 py-0.5 rounded">${ew.namaEwallet}</span>
+                            <p class="font-extrabold text-stone-900 text-sm tracking-wide mt-1">${ew.nomor}</p>
+                            <p class="text-[11px] text-stone-500">a.n. <b>${ew.atasNama}</b></p>
+                        </div>
+                        <button type="button" id="btn-copy-ewallet" onclick="salinNomorPembayaran('${ew.nomor}', 'btn-copy-ewallet')"
+                            class="bg-emaRed hover:bg-emaRedDark text-white text-xs font-bold px-3 py-2 rounded-lg transition flex items-center gap-1.5 flex-shrink-0 shadow-xs active:scale-95">
+                            <i class="far fa-copy"></i> <span>Salin</span>
+                        </button>
+                    </div>
+                    <p class="text-[11px] text-stone-500 mt-1.5"><i class="fas fa-info-circle text-emaRed mr-1"></i>Kirimkan screenshot bukti pembayaran melalui WhatsApp setelah pesanan terkirim.</p>
+                `;
+            } else if (metode === "Cash (Tunai)") {
+                box.innerHTML = `
+                    <div class="flex items-start gap-2">
+                        <i class="fas fa-check-circle text-emerald-600 mt-0.5"></i>
+                        <p>Pembayaran dilakukan secara <b>tunai (Cash)</b> saat mengambil pesanan di toko (<b>JL. Gambas, Per. Wahyu 24</b>) atau saat pesanan diantar. Mohon siapkan uang pas.</p>
+                    </div>
                 `;
             }
         }
 
-        // Buat tombol pill kategori secara dinamis
+        async function muatProduk() {
+            const loadingEl = document.getElementById('loading');
+            const gridEl = document.getElementById('product-grid');
+            try {
+                const response = await fetch(CONFIG.SCRIPT_URL);
+                if (!response.ok) throw new Error("HTTP " + response.status);
+                const data = await response.json();
+
+                if (!Array.isArray(data)) {
+                    throw new Error("Format data bukan daftar menu");
+                }
+
+                semuaProduk = data;
+                buatTabKategori(data);
+                tampilkanProduk(data);
+                
+                loadingEl.classList.add('hidden');
+                gridEl.classList.remove('hidden');
+            } catch (error) {
+                console.error("Gagal memuat produk:", error);
+                loadingEl.innerHTML = `
+                    <div class="bg-white border border-red-200 rounded-2xl p-6 max-w-md mx-auto shadow-xs">
+                        <i class="fas fa-exclamation-triangle text-2xl text-emaRed mb-2"></i>
+                        <p class="text-emaRed font-bold text-sm">Gagal memuat daftar menu</p>
+                        <p class="text-stone-500 text-xs mt-1">Pastikan Google Apps Script sudah di-deploy sebagai <b>Versi Baru</b> dan tab bernama <b>Produk</b>.</p>
+                        <button onclick="muatProduk()" class="mt-3 bg-emaRed text-white text-xs font-bold px-4 py-2 rounded-xl">Coba Muat Ulang</button>
+                    </div>
+                `;
+            }
+        }
+
         function buatTabKategori(produk) {
             const container = document.getElementById('category-tabs');
+            container.querySelectorAll('button:not([data-kat="Semua"])').forEach(el => el.remove());
+
             const kategoriUnik = [...new Set(produk.map(p => p.Kategori).filter(Boolean))];
             
             kategoriUnik.forEach(kat => {
+                const isBundling = String(kat).toLowerCase().includes('bundling') || String(kat).toLowerCase().includes('paket');
                 const btn = document.createElement('button');
                 btn.setAttribute('data-kat', kat);
                 btn.onclick = () => pilihKategori(kat);
-                btn.className = "kat-btn bg-white text-stone-600 hover:bg-emaYellowLight border border-stone-200 font-semibold px-4 py-2 rounded-full text-xs whitespace-nowrap shadow-xs transition";
-                btn.innerText = kat;
+                btn.className = "kat-btn bg-white text-stone-600 hover:bg-emaYellowLight border border-stone-200 font-semibold px-4 py-2 rounded-full text-xs whitespace-nowrap shadow-xs transition flex items-center gap-1.5";
+                btn.innerHTML = isBundling ? `<i class="fas fa-gift text-emaRed"></i> <span>${kat}</span>` : kat;
                 container.appendChild(btn);
             });
         }
@@ -353,9 +788,9 @@
             kategoriAktif = kat;
             document.querySelectorAll('.kat-btn').forEach(btn => {
                 if (btn.getAttribute('data-kat') === kat) {
-                    btn.className = "kat-btn bg-emaYellow text-emaRedDark font-bold border border-emaYellow shadow-sm px-4 py-2 rounded-full text-xs whitespace-nowrap transition";
+                    btn.className = "kat-btn bg-emaYellow text-emaRedDark font-bold border border-emaYellow shadow-sm px-4 py-2 rounded-full text-xs whitespace-nowrap transition flex items-center gap-1.5";
                 } else {
-                    btn.className = "kat-btn bg-white text-stone-600 hover:bg-emaYellowLight border border-stone-200 font-semibold px-4 py-2 rounded-full text-xs whitespace-nowrap shadow-xs transition";
+                    btn.className = "kat-btn bg-white text-stone-600 hover:bg-emaYellowLight border border-stone-200 font-semibold px-4 py-2 rounded-full text-xs whitespace-nowrap shadow-xs transition flex items-center gap-1.5";
                 }
             });
             filterProduk();
@@ -364,7 +799,9 @@
         function filterProduk() {
             const keyword = document.getElementById('search-input').value.toLowerCase();
             const hasil = semuaProduk.filter(p => {
-                const cocokNama = p.Nama_Produk.toLowerCase().includes(keyword);
+                const nama = String(p.Nama_Produk || "").toLowerCase();
+                const kat = String(p.Kategori || "").toLowerCase();
+                const cocokNama = nama.includes(keyword) || kat.includes(keyword);
                 const cocokKat = kategoriAktif === 'Semua' || p.Kategori === kategoriAktif;
                 return cocokNama && cocokKat;
             });
@@ -386,22 +823,29 @@
             emptyState.classList.add('hidden');
 
             daftar.forEach(item => {
-                const habis = Number(item.Stok) <= 0;
+                const stokNum = Number(item.Stok) || 0;
+                const habis = stokNum <= 0;
                 const foto = formatDriveImage(item.Foto_URL, 'https://via.placeholder.com/300x300/FFF8CC/C81010?text=Dapoer+Ema');
+                const katStr = String(item.Kategori || 'Menu');
+                const isBundling = katStr.toLowerCase().includes('bundling') || katStr.toLowerCase().includes('paket');
                 
+                const badgeKategori = isBundling
+                    ? `<span class="absolute top-2 left-2 bg-emaRed text-emaYellow text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow-xs flex items-center gap-1"><i class="fas fa-gift"></i> ${katStr}</span>`
+                    : `<span class="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-emaRedDark text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">${katStr}</span>`;
+
                 const card = `
-                    <div class="group bg-white rounded-2xl shadow-xs border border-stone-100 overflow-hidden flex flex-col justify-between hover:shadow-md hover:border-emaYellow transition duration-200">
+                    <div class="group bg-white rounded-2xl shadow-xs border ${isBundling ? 'border-emaYellow ring-1 ring-emaYellow/60' : 'border-stone-100'} overflow-hidden flex flex-col justify-between hover:shadow-md hover:border-emaYellow transition duration-200">
                         <div>
                             <div class="relative aspect-square bg-stone-100 overflow-hidden">
                                 <img src="${foto}" alt="${item.Nama_Produk}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 ${habis ? 'opacity-50 grayscale' : ''}">
                                 ${habis ? '<span class="absolute inset-0 bg-black/40 flex items-center justify-center"><span class="bg-emaRed text-white text-xs font-extrabold px-3 py-1 rounded-full tracking-wide">HABIS</span></span>' : ''}
-                                <span class="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-emaRedDark text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">${item.Kategori || 'Menu'}</span>
+                                ${badgeKategori}
                             </div>
                             <div class="p-3.5">
                                 <h3 class="font-bold text-stone-800 text-sm line-clamp-2 leading-snug">${item.Nama_Produk}</h3>
                                 <p class="text-emaRed font-extrabold text-base mt-1.5">${formatRupiah(item.Harga)}</p>
                                 <p class="text-[11px] text-stone-400 mt-0.5 flex items-center gap-1">
-                                    <i class="fas fa-box text-[10px]"></i> Tersedia: ${item.Stok}
+                                    <i class="fas fa-box text-[10px]"></i> Tersedia: ${stokNum}
                                 </p>
                             </div>
                         </div>
@@ -418,9 +862,6 @@
             });
         }
 
-        // ==========================================
-        // 3. LOGIKA KERANJANG BELANJA
-        // ==========================================
         function tambahKeKeranjang(idProduk) {
             const produk = semuaProduk.find(p => String(p.ID) === String(idProduk));
             if (!produk) return;
@@ -463,11 +904,11 @@
 
         function updateUIKeranjang() {
             const totalItem = keranjang.reduce((sum, item) => sum + item.qty, 0);
-            const totalHarga = keranjang.reduce((sum, item) => sum + (Number(item.Harga) * item.qty), 0);
+            const subtotal = keranjang.reduce((sum, item) => sum + (Number(item.Harga) * item.qty), 0);
 
             document.getElementById('cart-badge').innerText = totalItem;
             document.getElementById('float-qty').innerText = totalItem;
-            document.getElementById('float-total').innerText = formatRupiah(totalHarga);
+            document.getElementById('float-total').innerText = formatRupiah(subtotal);
 
             const floatBar = document.getElementById('floating-cart');
             if (totalItem > 0) {
@@ -475,6 +916,88 @@
             } else {
                 floatBar.classList.add('hidden');
             }
+        }
+
+        function terapkanVoucher() {
+            const kode = document.getElementById('promo-select').value;
+            const feedback = document.getElementById('promo-feedback');
+            const subtotal = keranjang.reduce((sum, item) => sum + (Number(item.Harga) * item.qty), 0);
+
+            const areaId = document.getElementById('shipping-area').value;
+            const areaObj = CONFIG.ONGKIR_AREA.find(a => a.id === areaId) || CONFIG.ONGKIR_AREA[0];
+
+            if (!kode) {
+                promoAktif = null;
+                feedback.classList.add('hidden');
+                hitungRingkasanTotal();
+                return;
+            }
+
+            feedback.classList.remove('hidden');
+            const dataPromo = CONFIG.KODE_PROMO[kode];
+
+            if (subtotal < dataPromo.minBelanja) {
+                promoAktif = null;
+                document.getElementById('promo-select').value = "";
+                feedback.className = "text-[11px] text-amber-700 font-medium";
+                feedback.innerHTML = `<i class="fas fa-exclamation-circle mr-1"></i>Minimal belanja ${formatRupiah(dataPromo.minBelanja)} untuk memakai promo <b>${kode}</b>.`;
+                hitungRingkasanTotal();
+                return;
+            }
+
+            if (dataPromo.tipe === "ongkir" && areaObj.tarif === 0) {
+                promoAktif = null;
+                document.getElementById('promo-select').value = "";
+                feedback.className = "text-[11px] text-amber-700 font-medium";
+                feedback.innerHTML = `<i class="fas fa-info-circle mr-1"></i>Pilih area pengantaran berbayar terlebih dahulu (Ambil di Toko sudah gratis ongkir).`;
+                hitungRingkasanTotal();
+                return;
+            }
+
+            promoAktif = { kode, ...dataPromo };
+            const nilaiPotongan = dataPromo.tipe === "ongkir" ? areaObj.tarif : dataPromo.nilai;
+            feedback.className = "text-[11px] text-emerald-700 font-semibold";
+            feedback.innerHTML = `<i class="fas fa-check-circle mr-1"></i>Promo <b>${kode}</b> aktif! Hemat ${dataPromo.tipe === 'persen' ? dataPromo.nilai + '%' : formatRupiah(nilaiPotongan)}.`;
+            hitungRingkasanTotal();
+        }
+
+        function hitungRingkasanTotal() {
+            const subtotal = keranjang.reduce((sum, item) => sum + (Number(item.Harga) * item.qty), 0);
+            
+            const areaId = document.getElementById('shipping-area').value;
+            const areaObj = CONFIG.ONGKIR_AREA.find(a => a.id === areaId) || CONFIG.ONGKIR_AREA[0];
+            const ongkir = areaObj.tarif;
+
+            let diskon = 0;
+            const discountRow = document.getElementById('summary-discount-row');
+            if (promoAktif && subtotal >= promoAktif.minBelanja) {
+                if (promoAktif.tipe === "ongkir") {
+                    diskon = ongkir;
+                } else if (promoAktif.tipe === "nominal") {
+                    diskon = promoAktif.nilai;
+                } else if (promoAktif.tipe === "persen") {
+                    diskon = Math.round((subtotal * promoAktif.nilai) / 100);
+                }
+
+                if (diskon > 0) {
+                    discountRow.classList.remove('hidden');
+                    document.getElementById('summary-promo-code').innerText = promoAktif.kode;
+                    document.getElementById('summary-discount').innerText = `- ${formatRupiah(diskon)}`;
+                } else {
+                    discountRow.classList.add('hidden');
+                }
+            } else {
+                promoAktif = null;
+                discountRow.classList.add('hidden');
+            }
+
+            const totalAkhir = Math.max(0, subtotal + ongkir - diskon);
+
+            document.getElementById('summary-subtotal').innerText = formatRupiah(subtotal);
+            document.getElementById('summary-ongkir').innerText = ongkir === 0 ? "Gratis (Rp 0)" : formatRupiah(ongkir);
+            document.getElementById('cart-total').innerText = formatRupiah(totalAkhir);
+
+            return { subtotal, ongkir, areaNama: areaObj.nama, diskon, totalAkhir };
         }
 
         function bukaKeranjang() {
@@ -502,12 +1025,7 @@
             form.classList.remove('hidden');
             summary.classList.remove('hidden');
 
-            let totalHarga = 0;
-
             keranjang.forEach(item => {
-                const subtotal = Number(item.Harga) * item.qty;
-                totalHarga += subtotal;
-
                 container.innerHTML += `
                     <div class="flex justify-between items-center bg-stone-50 border border-stone-100 p-3 rounded-xl">
                         <div class="flex-1 pr-2">
@@ -523,15 +1041,21 @@
                 `;
             });
 
-            document.getElementById('cart-total').innerText = formatRupiah(totalHarga);
+            if (document.getElementById('promo-select').value) {
+                terapkanVoucher();
+            } else {
+                hitungRingkasanTotal();
+            }
         }
 
-        // ==========================================
-        // 4. PROSES CHECKOUT -> SHEETS & WHATSAPP
-        // ==========================================
         async function prosesPesanan(e) {
             e.preventDefault();
             if (keranjang.length === 0) return;
+
+            if (statusTokoSaatIni === "TUTUP" && !CONFIG.JADWAL_TOKO.izinkanPesanSaatTutup) {
+                alert("Maaf, toko sedang tutup. Silakan pesan kembali pada jam operasional.");
+                return;
+            }
 
             const metodeRadio = document.querySelector('input[name="metode_bayar"]:checked');
             if (!metodeRadio) {
@@ -547,25 +1071,32 @@
             const nama = document.getElementById('cust-name').value.trim();
             const wa = document.getElementById('cust-wa').value.trim();
             const alamat = document.getElementById('cust-address').value.trim();
+            const catatan = document.getElementById('cust-notes').value.trim();
             const metodeBayar = metodeRadio.value;
+            const rincian = hitungRingkasanTotal();
 
-            let totalBayar = 0;
             let daftarItemTeks = [];
             let daftarItemWA = [];
 
             keranjang.forEach(item => {
                 const sub = Number(item.Harga) * item.qty;
-                totalBayar += sub;
                 daftarItemTeks.push(`${item.Nama_Produk} (${item.qty}x)`);
                 daftarItemWA.push(`• ${item.Nama_Produk} (${item.qty}x) = ${formatRupiah(sub)}`);
             });
 
+            const infoTambahanSheets = [
+                alamat,
+                `[${rincian.areaNama}]`,
+                promoAktif ? `[Promo: ${promoAktif.kode} -${formatRupiah(rincian.diskon)}]` : "",
+                catatan ? `[Catatan: ${catatan}]` : ""
+            ].filter(Boolean).join(" ");
+
             const payload = {
                 nama: nama,
                 wa: wa,
-                alamat: alamat,
+                alamat: infoTambahanSheets,
                 items: daftarItemTeks.join(", "),
-                total: totalBayar,
+                total: rincian.totalAkhir,
                 metodeBayar: metodeBayar,
                 cart: keranjang.map(item => ({ id: item.ID, qty: item.qty }))
             };
@@ -578,28 +1109,39 @@
                 const result = await response.json();
                 const idOrder = result.id || "ORD-BARU";
 
-                // Susun pesan WhatsApp
+                const teksCatatanWA = catatan ? `*Catatan:* ${catatan}\n` : "";
+                const teksPromoWA = (promoAktif && rincian.diskon > 0) 
+                    ? `*Promo (${promoAktif.kode}):* -${formatRupiah(rincian.diskon)}\n` 
+                    : "";
+                const teksJadwalWA = statusTokoSaatIni !== "BUKA" ? `*Status Order:* ${statusTokoSaatIni} (Jadwal Berikutnya)\n` : "";
+
                 const pesanWA = `Halo *${CONFIG.NAMA_TOKO}*, saya ingin memesan:\n\n` +
                                 `*No. Pesanan:* ${idOrder}\n` +
+                                teksJadwalWA +
                                 `*Nama:* ${nama}\n` +
                                 `*No. WA:* ${wa}\n` +
+                                `*Pengiriman:* ${rincian.areaNama}\n` +
                                 `*Alamat:* ${alamat}\n` +
+                                teksCatatanWA +
                                 `*Metode Bayar:* ${metodeBayar}\n\n` +
                                 `*Rincian Pesanan:*\n${daftarItemWA.join("\n")}\n\n` +
-                                `*Total Bayar: ${formatRupiah(totalBayar)}*\n\n` +
+                                `*Subtotal:* ${formatRupiah(rincian.subtotal)}\n` +
+                                `*Ongkos Kirim:* ${rincian.ongkir === 0 ? 'Gratis' : formatRupiah(rincian.ongkir)}\n` +
+                                teksPromoWA +
+                                `*Total Bayar: ${formatRupiah(rincian.totalAkhir)}*\n\n` +
                                 `Mohon diproses ya. Terima kasih!`;
 
                 const urlWA = `https://wa.me/${CONFIG.WA_ADMIN}?text=${encodeURIComponent(pesanWA)}`;
 
                 keranjang = [];
+                promoAktif = null;
                 updateUIKeranjang();
                 tutupKeranjang();
                 document.getElementById('checkout-form').reset();
+                document.getElementById('promo-feedback').classList.add('hidden');
                 document.getElementById('payment-detail-box').classList.add('hidden');
 
                 window.open(urlWA, '_blank');
-                
-                // Muat ulang stok terbaru di layar
                 muatProduk();
 
             } catch (error) {
@@ -611,8 +1153,14 @@
             }
         }
 
-        // Jalankan saat halaman dibuka
-        muatProduk();
+        // Inisialisasi aman saat halaman selesai dimuat
+        document.addEventListener('DOMContentLoaded', () => {
+            try { cekStatusJadwalToko(); } catch (e) { console.error(e); }
+            try { initOpsiOngkir(); } catch (e) { console.error(e); }
+            try { initOpsiPromo(); } catch (e) { console.error(e); }
+            try { muatUlasan(); } catch (e) { console.error(e); }
+            muatProduk();
+        });
     </script>
 </body>
 </html>
